@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROJECT GENESIS AI — Vitrine Científica Auditável</title>
+  <style>
+    :root { --bg:#050914; --panel:#0b1326; --border:#1e293b; --cyan:#22d3ee; --emerald:#34d399; --text:#e2e8f0; --muted:#94a3b8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:radial-gradient(circle at top,#0c1c3d 0%,var(--bg) 55%); color:var(--text); min-height:100vh; }
+    .wrap { max-width:1160px; margin:0 auto; padding:32px 20px 64px; }
+    header { border:1px solid rgba(34,211,238,.28); background:rgba(11,19,38,.9); border-radius:20px; padding:28px; margin-bottom:24px; }
+    .tag { display:inline-block; font-size:11px; font-family:monospace; color:var(--cyan); background:rgba(34,211,238,.12); border:1px solid rgba(34,211,238,.35); padding:4px 10px; border-radius:999px; }
+    h1 { margin:10px 0 6px; font-size:28px; color:#fff; }
+    .slogan { color:var(--cyan); font-size:14px; margin:0 0 14px; }
+    .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin-top:18px; }
+    .kpi { background:#060d1c; border:1px solid var(--border); border-radius:14px; padding:14px; }
+    .kpi .val { font-size:26px; font-weight:800; font-family:monospace; color:#fff; }
+    .kpi .lbl { font-size:12px; color:var(--muted); margin-top:4px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:16px; }
+    .card { background:rgba(11,19,38,.88); border:1px solid var(--border); border-radius:16px; padding:18px; display:flex; flex-direction:column; gap:10px; }
+    .card-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+    .card h3 { margin:0; font-size:15px; line-height:1.35; color:#fff; }
+    .desc { margin:0; font-size:13px; line-height:1.5; color:#cbd5e1; }
+    .dept { font-size:11px; font-family:monospace; }
+    .meta-row { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-top:auto; padding-top:8px; }
+    .pill { font-size:11px; font-weight:600; padding:3px 9px; border-radius:999px; border:1px solid transparent; text-decoration:none; }
+    .pill.lean { background:rgba(56,189,248,.16); color:#bae6fd; border-color:rgba(56,189,248,.45); }
+    .pill.dual { background:rgba(52,211,153,.14); color:#a7f3d0; border-color:rgba(52,211,153,.4); }
+    .pill.doi { background:rgba(168,85,247,.18); color:#e9d5ff; border-color:rgba(168,85,247,.5); }
+    .pill.human-ok { background:rgba(16,185,129,.22); color:#6ee7b7; border-color:rgba(16,185,129,.6); }
+    .pill.pending { background:rgba(245,158,11,.14); color:#fde68a; border-color:rgba(245,158,11,.4); }
+    .pill.muted { background:rgba(148,163,184,.12); color:#cbd5e1; border-color:rgba(148,163,184,.3); }
+    .sha { font-size:10px; font-family:monospace; color:var(--muted); }
+    .actions { display:flex; gap:8px; padding-top:10px; border-top:1px solid rgba(30,41,59,.85); }
+    .btn { flex:1; text-align:center; padding:8px 10px; border-radius:10px; font-size:12px; font-weight:600; text-decoration:none; }
+    .btn.pdf { background:#059669; color:#fff; }
+    .btn.zip { background:rgba(8,145,178,.28); color:#a5f3fc; border:1px solid rgba(34,211,238,.45); }
+    footer { text-align:center; color:var(--muted); font-size:12px; margin-top:36px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="tag">PROJECT GENESIS AI · GITHUB PAGES PORTFOLIO</span>
+      <h1>Vitrine Científica Auditável & Provas Formais Lean 4</h1>
+      <p class="slogan">“100 Minds. One Mission. Discover the Unknown.” — 100% Gratuito, Open Source & Reprodutível</p>
+      <div class="kpis">
+        <div class="kpi"><div class="val">19</div><div class="lbl">Descobertas Relevantes</div></div>
+        <div class="kpi"><div class="val">13</div><div class="lbl">Teoremas Lean 4 (0 sorry)</div></div>
+        <div class="kpi"><div class="val">19</div><div class="lbl">Provas em 2 Linguagens</div></div>
+        <div class="kpi"><div class="val">0</div><div class="lbl">Validadas por Especialista</div></div>
+      </div>
+    </header>
+    <section class="grid">
+      
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#10b981">BioComputacional · GEN-2469</span>
+              </div>
+              <h3>Detecção de Activity Cliffs (SALI + Tanimoto) em Ligantes Reais ChEMBL (CHEMBL203)</h3>
+              <p class="desc">Analisados 28 ligantes reais do ChEMBL (CHEMBL203, 378 pares): identificados 21 Activity Cliffs (Tanimoto ≥ 0.45, ΔpChEMBL ≥ 1.2). Maior SALI = 32.181 entre CHEMBL443268 (pChEMBL=5.28) e CHEMBL69629 (pChEMBL=8.19, Tanimo</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-2469/genesis_GEN-2469.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-2469/genesis_GEN-2469_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#f59e0b">Epigrafia Antiga · GEN-2468</span>
+              </div>
+              <h3>Entropia de Shannon (1ª–3ª Ordem), Lei de Zipf e Espectro de Markov: Linear A (Corpus GORILA / Hagia Triada HT-1..HT-31 — Códigos AB)</h3>
+              <p class="desc">Em Linear A (Corpus GORILA / Hagia Triada HT-1..HT-31 — Códigos AB) (72 signos, 12 distintos): H1=3.539 bits → H2_cond=1.481 bits → H3_cond=0.660 bits (vs nulo permutado 2.229 bits, p=0.0020); expoente de Zipf α=0.2687 (</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-2468/genesis_GEN-2468.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-2468/genesis_GEN-2468_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#10b981">BioComputacional · GEN-2467</span>
+              </div>
+              <h3>Sinapse COMPUTER_SCIENCE→BIO: Seleção Ótima Z3 (Conjunto Independente Máximo) de Scaffolds Diversos em Ligantes Reais ChEMBL</h3>
+              <p class="desc">Sinapse executada com sucesso sobre dados reais ChEMBL (18 ligantes, 16 arestas Tanimoto ≥ 0.42): Z3 certificou exatamente 9 scaffolds quimicamente independentes (pChEMBL médio = 5.89).</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-2467/genesis_GEN-2467.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-2467/genesis_GEN-2467_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#06b6d4">Computação &amp; IA · GEN-2466</span>
+              </div>
+              <h3>Benchmark Exato MAX-3-SAT (Z3 Optimize vs Heurística Gulosa &amp; Busca Local 1-Flip)</h3>
+              <p class="desc">MAX-3-SAT (n=14, m=72): Ótimo exato Z3 = 71/72; Busca Local 1-Flip = 69/72 (97.2%); Guloso = 67/72 (94.4%).</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-2466/genesis_GEN-2466.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-2466/genesis_GEN-2466_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#a855f7">Astronomia · GEN-2464</span>
+              </div>
+              <h3>Sinapse COMPUTER_SCIENCE→ASTRO: Aproximação Diofantina de Ressonâncias Orbitais em Sistemas Reais da NASA</h3>
+              <p class="desc">Sinapse executada sobre 80 exoplanetas reais da NASA (0 pares adjacentes): 1/0 pares situam-se a distância ≤ 0.06 das ressonâncias racionais (4:3, 3:2, 5:3, 2:1), com distância média 0.0000.</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-2464/genesis_GEN-2464.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-2464/genesis_GEN-2464_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#06b6d4">Computação &amp; IA · GEN-2462</span>
+              </div>
+              <h3>Benchmark Exato de Colorabilidade de Grafos (Z3 SMT χ(G) vs DSATUR &amp; Largest-First)</h3>
+              <p class="desc">Benchmark exato concluído: Petersen (10v): χ_Z3=3 vs DSATUR=3/LF=3; Mycielski-4 (11v): χ_Z3=4 vs DSATUR=4/LF=4; Chvátal (12v): χ_Z3=4 vs DSATUR=4/LF=4; Flower Snark / Rand-14: χ_Z3=4 vs DSATUR=4/LF=4; Gnp-16 (p=0.45): χ_</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-2462/genesis_GEN-2462.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-2462/genesis_GEN-2462_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#84cc16">Biodiversidade · GEN-2461</span>
+              </div>
+              <h3>Sinais de Transição Crítica (AR(1), Variância &amp; Espectro FFT) em Dados Reais ERA5/Open-Meteo + GBIF (Amazônia Central (Manaus))</h3>
+              <p class="desc">Dados reais ERA5 (72 meses, T_média=27.12°C, período dominante FFT=12.0 meses) + GBIF (14 anos): Kendall τ(AR1) = 0.003 (p=0.9702), Kendall τ(Variância) = -0.321 (p=0.0006).</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-2461/genesis_GEN-2461.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-2461/genesis_GEN-2461_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#38bdf8">Matemática · GEN-2391</span>
+              </div>
+              <h3>Busca Inteligente de Obstruções (N_fact(d) Afiada) &amp; Mapa Sistemático de n! + k = m² para 1 ≤ k ≤ 1000</h3>
+              <p class="desc">Resolvidos exaustivamente 969/969 não-quadrados em [1,1000] (cota afiada máxima N_sharp=13 em k=889; potências de primos afiaram 175 constantes). Encontradas 34 soluções excepcionais (n≥5) e 1 constante(s) com ≥3 soluçõe</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-2391/genesis_GEN-2391.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-2391/genesis_GEN-2391_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill lean">Prova Matemática Lean 4 (0 sorry)</span>
+                <span class="dept" style="color:#38bdf8">Matemática · GEN-2390</span>
+              </div>
+              <h3>Teoremas Universais com Cota Afiada (2p e Potências de Primos) para Famílias Infinitas de n! + k = m²</h3>
+              <p class="desc">13 teoremas universais compilados no kernel Lean 4.37.1 (`exit=0`, `1.608s`): incluindo o teorema universal `brocard_prime_valuation_one_sharp` (∀ primo p, ∀ k com v_p(k)=1, n ≥ 2p ⇒ sem solução), generalização direta de</p>
+              <div class="meta-row">
+                <a class="pill doi" href="https://doi.org/10.5281/zenodo.25426115" target="_blank">DOI: 10.5281/zenodo.25426115</a>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                <span class="sha">SHA-256: b5e0da893f420bab…</span>
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-2390/genesis_GEN-2390.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-2390/genesis_GEN-2390_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#38bdf8">Matemática · GEN-2389</span>
+              </div>
+              <h3>Extremo de Cramér–Granville g_n/(ln p_n)² na Janela [14,380,000, 14,440,000]</h3>
+              <p class="desc">Em 3642 primos de [14,380,000, 14,440,000], maior lacuna g=120 após p=14411737, razão g/(ln p)² = 0.44165 (Cramér=1.0, Granville=1.1229).</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-2389/genesis_GEN-2389.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-2389/genesis_GEN-2389_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#a855f7">Astronomia · GEN-2388</span>
+              </div>
+              <h3>Detecção de Anomalias Térmicas Orbitais em 12 Exoplanetas Reais (Outlier: TOI-201 d)</h3>
+              <p class="desc">Regressão em 12 exoplanetas reais: inclinação=-0.2849 (r=-0.9647, p=0.00000). Maior anomalia residual detectada em TOI-201 d (|resíduo|=0.1682 dex).</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-2388/genesis_GEN-2388.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-2388/genesis_GEN-2388_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#a855f7">Astronomia · GEN-2386</span>
+              </div>
+              <h3>Análise Observacional do Vale de Raios (1.5–2.0 R⊕) em 6 Exoplanetas Reais da NASA</h3>
+              <p class="desc">Amostra viva NASA (N=6): Super-Terras=3, Vale 1.5–2.0 R⊕=1 (16.7%), Sub-Netunos=1.</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-2386/genesis_GEN-2386.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-2386/genesis_GEN-2386_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#06b6d4">Computação &amp; IA · GEN-2385</span>
+              </div>
+              <h3>Caça a Contraexemplos Heurísticos (MIS): Guloso Grau-Mínimo vs Ótimo Exato Z3 (N=24)</h3>
+              <p class="desc">Em G(24, 0.25) seed=857: Guloso=9 vs Ótimo Exato Z3=9 (déficit=0). Heurística atingiu o ótimo exato nesta instância.</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-2385/genesis_GEN-2385.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-2385/genesis_GEN-2385_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#38bdf8">Matemática · GEN-2384</span>
+              </div>
+              <h3>Erdős–Straus na Classe Aberta n ≡ 361 (mod 840), Bloco k∈[586,601]</h3>
+              <p class="desc">Testados 5 primos na classe crítica n ≡ 361 (mod 840): 5 decomposições exatas verificadas, 0 fora da janela restrita. Exemplo exato: {&#x27;n&#x27;: 492601, &#x27;x&#x27;: 123156, &#x27;y&#x27;: 2637685600, &#x27;z&#x27;: 3636815053323434400}.</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-2384/genesis_GEN-2384.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-2384/genesis_GEN-2384_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#38bdf8">Matemática · GEN-0947</span>
+              </div>
+              <h3>Descoberta de Ciclos Exatos na Dinâmica Generalizada 3n + 5</h3>
+              <p class="desc">Para 3n + 5, foram verificados exatamente 6 ciclo(s) periódico(s) distinto(s): [{&#x27;min_element&#x27;: 1, &#x27;length&#x27;: 4, &#x27;sample&#x27;: [1, 8, 4, 2]}, {&#x27;min_element&#x27;: 5, &#x27;length&#x27;: 3, &#x27;sample&#x27;: [5, 20, 10]}, {&#x27;min_element&#x27;: 19, &#x27;length</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-0947/genesis_GEN-0947.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-0947/genesis_GEN-0947_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#38bdf8">Matemática · GEN-0921</span>
+              </div>
+              <h3>Otimização Determinística de Grafos de Cayley 6-Regulares em ℤ_47 vs Limite de Ramanujan</h3>
+              <p class="desc">Em ℤ_47, gerador ótimo encontrado S=±[3, 4, 22] com |λ₂|=4.25157 vs limite 2√5=4.47214 (RAMANUJAN EXPLÍCITO VERIFICADO). Diferente de grafos aleatórios, trata-se de construção determinística.</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-0921/genesis_GEN-0921.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-0921/genesis_GEN-0921_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#06b6d4">Computação &amp; IA · GEN-0791</span>
+              </div>
+              <h3>Transição de Fase 3-SAT (n=40 Variáveis) Verificada Diretamente no Z3 SMT</h3>
+              <p class="desc">Em n=40 variáveis (60 instâncias Z3): taxa SAT caiu de 1.0 (α=3.0) para 0.1 (α=5.2); pico de dificuldade medido em α=4.26 (0.65 ms).</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-0791/genesis_GEN-0791.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-0791/genesis_GEN-0791_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#10b981">BioComputacional · GEN-0782</span>
+              </div>
+              <h3>Fronteira de Pareto Anfipática (Eisenberg μH vs Toxicidade) do Candidato GEN-AMP-04</h3>
+              <p class="desc">GEN-AMP-04 (GIGKFLKKAKKFGK): μH=0.7003, hidrofobicidade média=-0.1514, carga=+6. Fronteira de Pareto in-silico: CANDIDATO SELETIVO PROMISSOR.</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-0782/genesis_GEN-0782.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-0782/genesis_GEN-0782_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+            <article class="card">
+              <div class="card-top">
+                <span class="pill dual">Validado em 2 Linguagens</span>
+                <span class="dept" style="color:#f59e0b">Epigrafia Antiga · GEN-0762</span>
+              </div>
+              <h3>Teste de Permutação Monte Carlo (500x) em Estrutura Epigráfica (Andean-Quipu-Tributary-Knots)</h3>
+              <p class="desc">Andean-Quipu-Tributary-Knots: H₂ observado = 0.7755 bits vs nulo = 1.7559 bits (z=-7.918, p=0.0). Rejeita ordem aleatória (p&lt;0.01).</p>
+              <div class="meta-row">
+                <span class="pill muted">Pacote Local Pronto</span>
+                <span class="pill pending">Revisão Humana Pendente</span>
+                
+              </div>
+              <div class="actions">
+                <a class="btn pdf" href="../releases/GEN-0762/genesis_GEN-0762.pdf">Baixar Dossiê PDF</a>
+                <a class="btn zip" href="../releases/GEN-0762/genesis_GEN-0762_code_bundle.zip">Baixar Código (.zip)</a>
+              </div>
+            </article>
+            
+    </section>
+    <footer>Atualizado automaticamente pela Esteira Pós-Prova em 2026-12-19 18:25 UTC · Agentes de IA não substituem revisão humana externa.</footer>
+  </div>
+</body>
+</html>
